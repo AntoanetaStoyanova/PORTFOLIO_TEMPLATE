@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+
+{% block title %}Contact — Sophie Dupont{% endblock %}
+
+{% block content %}
+
+<section class="page-header section">
+  <div class="section__label">Contact</div>
+  <h1>Travaillons<br /><em>ensemble</em></h1>
+  <p class="page-header__sub">
+    Recruteur, entreprise, collaborateur — je lis tous mes messages avec attention.
+  </p>
+</section>
+
+<section class="contact-section section">
+
+  <div class="contact-grid">
+
+    <!-- ── FORMULAIRE ────────────────────────────────────────────────── -->
+    <div class="contact-form-wrap">
+
+      <!-- Flash messages -->
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+          {% for category, msg in messages %}
+            <div class="flash flash--{{ category }}">{{ msg }}</div>
+          {% endfor %}
+        {% endif %}
+      {% endwith %}
+
+      <form method="POST" action="{{ url_for('contact') }}" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Votre nom</label>
+          <input type="text" id="name" name="name" placeholder="Marie Martin" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Votre e-mail</label>
+          <input type="email" id="email" name="email" placeholder="marie@entreprise.fr" required />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Votre message</label>
+          <textarea id="message" name="message" rows="5"
+            placeholder="Bonjour Sophie, je suis intéressé(e) par votre profil pour une alternance…"
+            required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Envoyer le message</button>
+      </form>
+    </div>
+
+    <!-- ── INFOS ──────────────────────────────────────────────────────── -->
+    <div class="contact-info">
+      <div class="contact-info__item">
+        <span class="contact-info__icon">✉️</span>
+        <div>
+          <strong>E-mail</strong>
+          <p><a href="mailto:sophie.dupont@email.com">sophie.dupont@email.com</a></p>
+          <!-- ✏️ Mets ton vrai e-mail ici -->
+        </div>
+      </div>
+
+      <div class="contact-info__item">
+        <span class="contact-info__icon">💼</span>
+        <div>
+          <strong>LinkedIn</strong>
+          <p><a href="https://linkedin.com/in/VOTRE-LINKEDIN" target="_blank" rel="noopener">
+            linkedin.com/in/sophie-dupont
+          </a></p>
+        </div>
+      </div>
+
+      <div class="contact-info__item">
+        <span class="contact-info__icon">🎨</span>
+        <div>
+          <strong>Behance / Dribbble</strong>
+          <p><a href="https://behance.net/VOTRE-BEHANCE" target="_blank" rel="noopener">
+            behance.net/sophie-dupont
+          </a></p>
+        </div>
+      </div>
+
+      <div class="contact-info__item">
+        <span class="contact-info__icon">📄</span>
+        <div>
+          <strong>CV</strong>
+          <p><a href="{{ url_for('static', filename='img/cv-sophie-dupont.pdf') }}" download>
+            Télécharger mon CV (PDF)
+          </a></p>
+          <!-- ✏️ Mets ton CV dans static/img/ et mets à jour le nom du fichier -->
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}

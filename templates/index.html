@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+
+{% block title %}Varbinna Stoyanova — À propos{% endblock %}
+
+{% block content %}
+
+<!-- ── HERO ──────────────────────────────────────────────────────────── -->
+<section class="hero">
+  <div class="hero__text">
+    <p class="hero__eyebrow">Bonjour, je suis</p>
+    <h1 class="hero__name">Varbinna<br /><em>Stoyanova</em></h1>
+    <p class="hero__role">Designer UX/UI · Étudiante en Master</p>
+    <a href="{{ url_for('portfolio') }}" class="btn">Voir mon travail</a>
+  </div>
+
+  <!-- À propos côté droit du hero -->
+  <div class="hero__about">
+    <p class="hero__about-label">À propos</p>
+    <p class="hero__about-text">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+      incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+      exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+    </p>
+    <p class="hero__about-text">
+      Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+      fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.
+    </p>
+    <!-- ✏️ Remplace ce texte par ta vraie présentation -->
+  </div>
+</section>
+
+<!-- ── À PROPOS ───────────────────────────────────────────────────────── -->
+<section class="about section">
+  <div class="section__label">À propos</div>
+
+  <div class="about__grid">
+    <div class="about__bio">
+      <h2>Créer des expériences<br /><em>qui ont du sens</em></h2>
+      <p>
+        <!-- ✏️ Complète cette partie avec ta propre histoire détaillée -->
+        Passionnée par l'intersection entre la psychologie cognitive et le design,
+        j'intègre un Master UX/UI pour transformer mes intuitions en méthodes rigoureuses.
+        Mon objectif : concevoir des interfaces qui réduisent l'effort et amplifient le plaisir.
+      </p>
+      <p>
+        Avant ce master, j'ai [ton parcours ici — licence, expériences, passions].
+        J'aime [tes centres d'intérêt design ou perso] et je m'inspire de [références].
+      </p>
+    </div>
+
+    <div class="about__details">
+      <div class="detail-card">
+        <span class="detail-card__icon">🎓</span>
+        <div>
+          <strong>Formation</strong>
+          <p>Master UX/UI Design<br />— en cours (2025-2027)</p>
+        </div>
+      </div>
+      <div class="detail-card">
+        <span class="detail-card__icon">🔍</span>
+        <div>
+          <strong>Je recherche</strong>
+          <p>Alternance UX/UI Design<br />à partir de [date]</p>
+        </div>
+      </div>
+      <div class="detail-card">
+        <span class="detail-card__icon">📍</span>
+        <div>
+          <strong>Localisation</strong>
+          <p>[Ta ville] — mobilité [région]</p>
+        </div>
+      </div>
+
+      <!-- Compétences -->
+      <div class="skills-block">
+        <h3>Compétences</h3>
+        <div class="skills-tags">
+          <span>Figma</span>
+          <span>Wireframing</span>
+          <span>Prototypage</span>
+          <span>User Research</span>
+          <span>Design Thinking</span>
+          <span>Adobe XD</span>
+          <!-- Ajoute les tiennes ! -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

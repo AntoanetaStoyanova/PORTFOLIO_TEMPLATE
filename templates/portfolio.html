@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+
+{% block title %}Portfolio — Sophie Dupont{% endblock %}
+
+{% block content %}
+
+<section class="page-header section">
+  <div class="section__label">Travaux</div>
+  <h1>Mon <em>portfolio</em></h1>
+  <p class="page-header__sub">
+    Projets académiques, personnels et professionnels — chacun raconte une démarche.
+  </p>
+</section>
+
+<!-- ── PROJETS ────────────────────────────────────────────────────────── -->
+<section class="projects section">
+
+  <!-- ── PROJET 1 ─────────────────────────────────────────────────────── -->
+  <article class="project-card" data-index="01">
+    <div class="project-card__image">
+      <!-- Remplace par ta capture d'écran dans static/img/ -->
+      <div class="project-placeholder">Aperçu projet</div>
+      <!-- <img src="{{ url_for('static', filename='img/projet1.jpg') }}" alt="Projet 1" /> -->
+    </div>
+    <div class="project-card__content">
+      <span class="project-card__tag">UX Research · Figma</span>
+      <h2 class="project-card__title">Nom du projet</h2>
+      <p class="project-card__desc">
+        <!-- ✏️ Décris ton projet ici : contexte, problématique, ta démarche -->
+        Courte description du projet. Quelle était la problématique ? Comment l'as-tu abordée ?
+        Quels outils et méthodes as-tu utilisés ?
+      </p>
+      <div class="project-card__footer">
+        <a href="#" class="btn btn--outline">Voir le projet →</a>
+        <!-- Lien vers Behance, Figma, ou une page de cas d'usage -->
+      </div>
+    </div>
+  </article>
+
+  <!-- ── PROJET 2 ─────────────────────────────────────────────────────── -->
+  <article class="project-card project-card--reverse" data-index="02">
+    <div class="project-card__image">
+      <div class="project-placeholder">Aperçu projet</div>
+    </div>
+    <div class="project-card__content">
+      <span class="project-card__tag">UI Design · Prototypage</span>
+      <h2 class="project-card__title">Nom du projet</h2>
+      <p class="project-card__desc">
+        Courte description du projet. Quelle était la problématique ? Comment l'as-tu abordée ?
+        Quels outils et méthodes as-tu utilisés ?
+      </p>
+      <div class="project-card__footer">
+        <a href="#" class="btn btn--outline">Voir le projet →</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- ── PROJET 3 ─────────────────────────────────────────────────────── -->
+  <article class="project-card" data-index="03">
+    <div class="project-card__image">
+      <div class="project-placeholder">Aperçu projet</div>
+    </div>
+    <div class="project-card__content">
+      <span class="project-card__tag">Design Thinking · Workshop</span>
+      <h2 class="project-card__title">Nom du projet</h2>
+      <p class="project-card__desc">
+        Courte description du projet. Quelle était la problématique ? Comment l'as-tu abordée ?
+        Quels outils et méthodes as-tu utilisés ?
+      </p>
+      <div class="project-card__footer">
+        <a href="#" class="btn btn--outline">Voir le projet →</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- ✏️ Duplique un <article class="project-card"> pour ajouter d'autres projets -->
+
+</section>
+
+<!-- ── CTA ────────────────────────────────────────────────────────────── -->
+<section class="cta section">
+  <p>Envie d'en savoir plus ?</p>
+  <a href="{{ url_for('contact') }}" class="btn">Contactez-moi</a>
+</section>
+
+{% endblock %}
